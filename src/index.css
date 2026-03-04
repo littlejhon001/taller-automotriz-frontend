@@ -1,0 +1,115 @@
+/* ============================================================
+   TALLER AUTOMOTRIZ — Variables de diseño y paleta de colores
+   ============================================================ */
+
+:root {
+  /* ── Renderizado de texto ─────────────────────────────────── */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* ── Paleta principal ─────────────────────────────────────── */
+  --ta-blue-900:   #1E3A8A;   /* Encabezados, sidebar, primario       */
+  --ta-blue-800:   #1E40AF;   /* Hover de primario                    */
+  --ta-blue-700:   #1D4ED8;   /* Activo / foco de primario            */
+  --ta-blue-100:   #DBEAFE;   /* Fondo de badges azules               */
+  --ta-blue-50:    #EFF6FF;   /* Fondo hover de filas/items           */
+
+  /* ── Neutros ──────────────────────────────────────────────── */
+  --ta-gray-50:    #F9FAFB;   /* Fondo general de la app              */
+  --ta-gray-100:   #F3F4F6;   /* Fondos de secciones / inputs         */
+  --ta-gray-200:   #E5E7EB;   /* Bordes, divisores                    */
+  --ta-gray-400:   #9CA3AF;   /* Texto placeholder                    */
+  --ta-gray-600:   #4B5563;   /* Texto secundario                     */
+  --ta-gray-800:   #1F2937;   /* Texto principal                      */
+  --ta-white:      #FFFFFF;   /* Tarjetas, modales, contenido         */
+
+  /* ── Estados / semáforo ──────────────────────────────────── */
+  --ta-green-600:  #10B981;   /* Confirmación, éxito, entregado       */
+  --ta-green-100:  #D1FAE5;   /* Fondo de badges verdes               */
+  --ta-green-700:  #059669;   /* Hover de botón verde                 */
+
+  --ta-red-500:    #EF4444;   /* Alertas, errores, pendiente          */
+  --ta-red-100:    #FEE2E2;   /* Fondo de badges rojos                */
+  --ta-red-700:    #B91C1C;   /* Hover de botón rojo/danger           */
+
+  --ta-yellow-400: #FBBF24;   /* Advertencia, urgente                 */
+  --ta-yellow-100: #FEF9C3;   /* Fondo de badges amarillos            */
+
+  --ta-orange-500: #F97316;   /* Prioridad urgente (badge)            */
+  --ta-orange-100: #FFEDD5;   /* Fondo de badge urgente               */
+
+  /* ── Tipografía ──────────────────────────────────────────── */
+  --ta-font-sans:  'Inter', system-ui, -apple-system, sans-serif;
+  --ta-font-size-base: 0.9375rem;  /* 15px */
+
+  /* ── Espaciado ───────────────────────────────────────────── */
+  --ta-sidebar-width:       250px;
+  --ta-sidebar-collapsed:    64px;
+  --ta-navbar-height:        56px;
+  --ta-border-radius:         6px;
+  --ta-border-radius-lg:     10px;
+  --ta-card-shadow: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.04);
+  --ta-card-shadow-hover: 0 4px 12px rgba(0,0,0,.10);
+
+  /* ── Transiciones ────────────────────────────────────────── */
+  --ta-transition: 150ms ease;
+}
+
+/* ── Override de variables Bootstrap 5 con la paleta del proyecto ── */
+:root {
+  /* Primary → Azul oscuro */
+  --bs-primary:          var(--ta-blue-900);
+  --bs-primary-rgb:      30, 58, 138;
+  --bs-link-color:       var(--ta-blue-900);
+  --bs-link-hover-color: var(--ta-blue-700);
+
+  /* Success → Verde */
+  --bs-success:          var(--ta-green-600);
+  --bs-success-rgb:      16, 185, 129;
+
+  /* Danger → Rojo */
+  --bs-danger:           var(--ta-red-500);
+  --bs-danger-rgb:       239, 68, 68;
+
+  /* Warning → Amarillo */
+  --bs-warning:          var(--ta-yellow-400);
+  --bs-warning-rgb:      251, 191, 36;
+
+  /* Cuerpo */
+  --bs-body-bg:          var(--ta-gray-50);
+  --bs-body-color:       var(--ta-gray-800);
+  --bs-body-font-family: var(--ta-font-sans);
+  --bs-body-font-size:   var(--ta-font-size-base);
+
+  /* Bordes */
+  --bs-border-color:     var(--ta-gray-200);
+  --bs-border-radius:    var(--ta-border-radius);
+  --bs-border-radius-lg: var(--ta-border-radius-lg);
+
+  /* Cards */
+  --bs-card-bg:          var(--ta-white);
+  --bs-card-box-shadow:  var(--ta-card-shadow);
+  --bs-card-border-color: var(--ta-gray-200);
+
+  /* Inputs */
+  --bs-form-control-bg:   var(--ta-white);
+  --bs-input-bg:          var(--ta-white);
+}
+
+/* ── Reset mínimo compatible con Bootstrap ─────────────────────── */
+body {
+  background-color: var(--ta-gray-50);
+  color:            var(--ta-gray-800);
+  font-family:      var(--ta-font-sans);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@keyframes ta-spin {
+  to { transform: rotate(360deg); }
+}
+

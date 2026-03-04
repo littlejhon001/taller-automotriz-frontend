@@ -1,0 +1,185 @@
+/* ============================================================
+   TALLER AUTOMOTRIZ — Componentes y overrides de Bootstrap
+   ============================================================ */
+
+/* ── Botones primarios ─────────────────────────────────────────── */
+.btn-primary {
+  background-color: var(--ta-blue-900);
+  border-color:     var(--ta-blue-900);
+  color:            var(--ta-white);
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--ta-blue-800);
+  border-color:     var(--ta-blue-800);
+}
+.btn-primary:active {
+  background-color: var(--ta-blue-700) !important;
+  border-color:     var(--ta-blue-700) !important;
+}
+
+/* ── Botones de éxito ──────────────────────────────────────────── */
+.btn-success {
+  background-color: var(--ta-green-600);
+  border-color:     var(--ta-green-600);
+  color:            var(--ta-white);
+}
+.btn-success:hover,
+.btn-success:focus {
+  background-color: var(--ta-green-700);
+  border-color:     var(--ta-green-700);
+}
+
+/* ── Botones de peligro ────────────────────────────────────────── */
+.btn-danger {
+  background-color: var(--ta-red-500);
+  border-color:     var(--ta-red-500);
+}
+.btn-danger:hover,
+.btn-danger:focus {
+  background-color: var(--ta-red-700);
+  border-color:     var(--ta-red-700);
+}
+
+/* ── Navbar / Sidebar ──────────────────────────────────────────── */
+.ta-sidebar {
+  width:            var(--ta-sidebar-width);
+  background-color: var(--ta-blue-900);
+  color:            var(--ta-white);
+  min-height:       100vh;
+  transition:       width var(--ta-transition);
+}
+.ta-sidebar-link {
+  color:            rgba(255, 255, 255, 0.80);
+  text-decoration:  none;
+  display:          flex;
+  align-items:      center;
+  gap:              0.75rem;
+  padding:          0.6rem 1rem;
+  border-radius:    var(--ta-border-radius);
+  transition:       background var(--ta-transition), color var(--ta-transition);
+}
+.ta-sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+  color:            var(--ta-white);
+}
+.ta-sidebar-link.active {
+  background-color: rgba(255, 255, 255, 0.18);
+  color:            var(--ta-white);
+  font-weight:      600;
+}
+
+.ta-navbar {
+  height:           var(--ta-navbar-height);
+  background-color: var(--ta-white);
+  border-bottom:    1px solid var(--ta-gray-200);
+  box-shadow:       0 1px 4px rgba(0,0,0,.06);
+}
+
+/* ── Cards ─────────────────────────────────────────────────────── */
+.ta-card {
+  background:    var(--ta-white);
+  border:        1px solid var(--ta-gray-200);
+  border-radius: var(--ta-border-radius-lg);
+  box-shadow:    var(--ta-card-shadow);
+  transition:    box-shadow var(--ta-transition);
+}
+.ta-card:hover {
+  box-shadow: var(--ta-card-shadow-hover);
+}
+
+/* ── Badges de estado OT ───────────────────────────────────────── */
+.badge-recibido             { background-color: var(--ta-blue-100);   color: var(--ta-blue-900);  }
+.badge-diagnostico          { background-color: var(--ta-yellow-100); color: #92400E;             }
+.badge-en_reparacion        { background-color: var(--ta-orange-100); color: #9A3412;             }
+.badge-esperando_repuestos  { background-color: var(--ta-red-100);    color: var(--ta-red-700);   }
+.badge-terminado            { background-color: var(--ta-green-100);  color: #065F46;             }
+.badge-entregado            { background-color: var(--ta-gray-200);   color: var(--ta-gray-600);  }
+
+/* ── Badges de prioridad ───────────────────────────────────────── */
+.badge-baja    { background-color: var(--ta-gray-100);   color: var(--ta-gray-600);  }
+.badge-normal  { background-color: var(--ta-blue-100);   color: var(--ta-blue-900);  }
+.badge-urgente { background-color: var(--ta-orange-100); color: var(--ta-orange-500);font-weight: 600; }
+
+/* ── Badges de pago ────────────────────────────────────────────── */
+.badge-pendiente  { background-color: var(--ta-yellow-100); color: #92400E; }
+.badge-pagado     { background-color: var(--ta-green-100);  color: #065F46; }
+.badge-cancelado  { background-color: var(--ta-red-100);    color: var(--ta-red-700); }
+
+/* ── Stock bajo — alerta en tabla de repuestos ─────────────────── */
+.stock-critico  { color: var(--ta-red-500);    font-weight: 600; }
+.stock-bajo     { color: var(--ta-yellow-400); font-weight: 600; }
+.stock-ok       { color: var(--ta-green-600); }
+
+/* ── KPI Cards del Dashboard ───────────────────────────────────── */
+.ta-kpi-card {
+  background:    var(--ta-white);
+  border-left:   4px solid var(--ta-blue-900);
+  border-radius: var(--ta-border-radius-lg);
+  box-shadow:    var(--ta-card-shadow);
+  padding:       1.25rem 1.5rem;
+}
+.ta-kpi-card--success { border-left-color: var(--ta-green-600); }
+.ta-kpi-card--danger  { border-left-color: var(--ta-red-500);   }
+.ta-kpi-card--warning { border-left-color: var(--ta-yellow-400); }
+.ta-kpi-value {
+  font-size:   2rem;
+  font-weight: 700;
+  color:       var(--ta-gray-800);
+  line-height: 1.1;
+}
+.ta-kpi-label {
+  font-size:  0.8125rem;
+  color:      var(--ta-gray-600);
+  margin-top: 0.25rem;
+}
+
+/* ── Tabla ─────────────────────────────────────────────────────── */
+.table > thead {
+  background-color: var(--ta-gray-100);
+  color:            var(--ta-gray-600);
+  font-size:        0.8125rem;
+  text-transform:   uppercase;
+  letter-spacing:   0.04em;
+}
+.table-hover > tbody > tr:hover > * {
+  background-color: var(--ta-blue-50);
+}
+
+/* ── Form controls focus ───────────────────────────────────────── */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--ta-blue-700);
+  box-shadow:   0 0 0 3px rgba(29, 78, 216, 0.15);
+}
+
+/* ── Layout principal ──────────────────────────────────────────── */
+.ta-layout {
+  display:   flex;
+  min-height: 100vh;
+}
+.ta-main {
+  flex:             1;
+  display:          flex;
+  flex-direction:   column;
+  background-color: var(--ta-gray-50);
+  overflow-x:       hidden;
+}
+.ta-content {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+/* ── Texto ─────────────────────────────────────────────────────── */
+.text-primary   { color: var(--ta-blue-900)  !important; }
+.text-success   { color: var(--ta-green-600) !important; }
+.text-danger    { color: var(--ta-red-500)   !important; }
+.text-warning   { color: var(--ta-yellow-400)!important; }
+.text-muted     { color: var(--ta-gray-600)  !important; }
+
+/* ── Fondo ─────────────────────────────────────────────────────── */
+.bg-primary     { background-color: var(--ta-blue-900)  !important; }
+.bg-success     { background-color: var(--ta-green-600) !important; }
+.bg-danger      { background-color: var(--ta-red-500)   !important; }
+.bg-light       { background-color: var(--ta-gray-100)  !important; }
+.bg-white       { background-color: var(--ta-white)     !important; }
